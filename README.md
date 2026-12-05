@@ -50,6 +50,13 @@ All rectifier outputs contain a considerable amount of ripple in addition to the
 5. Simulate both rectifiers, with and without filter, in Proteus and capture the input and output waveforms on the virtual oscilloscope.
 
 ## CIRCUIT DIAGRAMS
+Half Wave Rectifier:
+<img width="1244" height="1600" alt="image" src="https://github.com/user-attachments/assets/d58c08f4-2020-420f-bbbf-66d501e0fec7" />
+
+
+Full wave rectifier:
+
+<img width="1600" height="1552" alt="image" src="https://github.com/user-attachments/assets/1e0c6ccd-6c73-4cb5-b779-8a4a528922b1" />
 
 ### Half wave rectifier without filter
 
